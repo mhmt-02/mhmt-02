@@ -8,7 +8,7 @@
 
 ### 👤 About Me
  
-Full-Stack Developer focused on building performant, scalable web applications — from database schema to polished UI.
+Full-Stack Developer focused on building performant, scalable web applications — from database schema to polished UI. 
 Graduated **1st in class** with a Distinction (92%) from the University of Baghdad.
 I work across the full stack with a strong emphasis on clean architecture, great developer experience, and shipping real products.
 
